@@ -1,0 +1,4 @@
+project_id = "wpftbxmsqqvgwlsfklfw"
+
+[functions.send-contact-email]
+verify_jwt = false
